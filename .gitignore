@@ -1,0 +1,40 @@
+# State and output the scripts write next to themselves
+code/monitoring/state.json
+code/monitoring/revive-state.json
+code/reports/cache/
+code/reports/token-log.md
+code/reports/sessions.json
+*.out.png
+chart-*.png
+
+# Never commit live logs, customer files or credentials
+*.log
+run-log.md
+check-log.md
+.env
+*.pfx
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local credentials and generated state
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pfx
+*.p12
+*.jks
+*.keystore
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+
+code/store/*.db
+code/store/*.sqlite
+code/store/*.sqlite3
+chart-preview.png

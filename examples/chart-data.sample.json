@@ -1,0 +1,12 @@
+{
+  "date": "3 Dec",
+  "ads": [
+    { "title": "AD-07  Coffee product (Facebook)", "noreply": 4, "replied": 6, "serious": 2, "order": 1, "newest": "2 Dec", "ended": false },
+    { "title": "AD-05  Collagen sachets (Instagram)", "noreply": 3, "replied": 2, "serious": 1, "order": 0, "newest": "1 Dec", "ended": false },
+    { "title": "AD-02  Private label capsules (Facebook)", "noreply": 1, "replied": 1, "serious": 0, "order": 0, "newest": "24 Nov", "ended": true }
+  ],
+  "notads": [
+    { "title": "Website", "noreply": 2, "replied": 3, "serious": 1, "order": 0, "newest": "3 Dec" }
+  ],
+  "footer": [ "Sample data, not real figures.", "Each lead sits in one segment only (its furthest stage)." ]
+}
